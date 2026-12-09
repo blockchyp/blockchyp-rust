@@ -4,9 +4,9 @@ use std::error::Error;
 fn activate_terminal_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client

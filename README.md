@@ -26,9 +26,9 @@ use ::blockchyp::*;
 
 fn main() {
     let creds = APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     let client = Client::new(creds);
@@ -143,9 +143,9 @@ use std::error::Error;
 fn charge_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -234,9 +234,9 @@ use std::error::Error;
 fn preauth_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -298,9 +298,9 @@ use std::error::Error;
 fn capture_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -403,9 +403,9 @@ use std::error::Error;
 fn refund_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -467,9 +467,9 @@ use std::error::Error;
 fn void_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -541,9 +541,9 @@ use std::error::Error;
 fn card_metadata_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -616,9 +616,9 @@ use std::error::Error;
 fn reverse_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -719,9 +719,9 @@ use std::error::Error;
 fn gift_activate_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -800,9 +800,9 @@ use std::error::Error;
 fn balance_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -862,9 +862,9 @@ use std::error::Error;
 fn close_batch_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -1009,9 +1009,9 @@ use std::error::Error;
 fn send_payment_link_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -1092,9 +1092,9 @@ use std::error::Error;
 fn resend_payment_link_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -1146,9 +1146,9 @@ use std::error::Error;
 fn cancel_payment_link_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -1210,9 +1210,9 @@ use std::error::Error;
 fn payment_link_status_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -1269,9 +1269,9 @@ use std::error::Error;
 fn transaction_status_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -1327,9 +1327,9 @@ use std::error::Error;
 fn cash_discount_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -1403,9 +1403,9 @@ use std::error::Error;
 fn batch_history_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -1464,9 +1464,9 @@ use std::error::Error;
 fn batch_details_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -1562,9 +1562,9 @@ use std::error::Error;
 fn transaction_history_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -1619,9 +1619,9 @@ use std::error::Error;
 fn list_queued_transactions_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -1675,9 +1675,9 @@ use std::error::Error;
 fn delete_queued_transaction_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -1749,9 +1749,9 @@ use std::error::Error;
 fn ping_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -1808,9 +1808,9 @@ use std::error::Error;
 fn locate_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -1864,9 +1864,9 @@ use std::error::Error;
 fn clear_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -1951,9 +1951,9 @@ use std::error::Error;
 fn terminal_status_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -2022,9 +2022,9 @@ use std::error::Error;
 fn capture_signature_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -2096,9 +2096,9 @@ use std::error::Error;
 fn new_transaction_display_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -2201,9 +2201,9 @@ use std::error::Error;
 fn update_transaction_display_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -2282,9 +2282,9 @@ use std::error::Error;
 fn message_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -2349,9 +2349,9 @@ use std::error::Error;
 fn boolean_prompt_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -2427,9 +2427,9 @@ use std::error::Error;
 fn text_prompt_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -2486,9 +2486,9 @@ use std::error::Error;
 fn terminals_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -2543,9 +2543,9 @@ use std::error::Error;
 fn deactivate_terminal_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -2607,9 +2607,9 @@ use std::error::Error;
 fn activate_terminal_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -2662,9 +2662,9 @@ use std::error::Error;
 fn reboot_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -2774,9 +2774,9 @@ use std::error::Error;
 fn terms_and_conditions_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -2835,9 +2835,9 @@ use std::error::Error;
 fn tc_templates_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -2889,9 +2889,9 @@ use std::error::Error;
 fn tc_template_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -2951,9 +2951,9 @@ use std::error::Error;
 fn tc_update_template_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -3011,9 +3011,9 @@ use std::error::Error;
 fn tc_delete_template_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -3075,9 +3075,9 @@ use std::error::Error;
 fn tc_log_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -3132,9 +3132,9 @@ use std::error::Error;
 fn tc_entry_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -3212,9 +3212,9 @@ use std::error::Error;
 fn enroll_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -3273,9 +3273,9 @@ use std::error::Error;
 fn token_metadata_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -3328,9 +3328,9 @@ use std::error::Error;
 fn link_token_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -3386,9 +3386,9 @@ use std::error::Error;
 fn unlink_token_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -3441,9 +3441,9 @@ use std::error::Error;
 fn update_token_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -3498,9 +3498,9 @@ use std::error::Error;
 fn delete_token_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -3588,9 +3588,9 @@ use std::error::Error;
 fn update_customer_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -3654,9 +3654,9 @@ use std::error::Error;
 fn customer_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -3711,9 +3711,9 @@ use std::error::Error;
 fn customer_search_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -3765,9 +3765,9 @@ use std::error::Error;
 fn delete_customer_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -3835,9 +3835,9 @@ use std::error::Error;
 fn survey_questions_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -3889,9 +3889,9 @@ use std::error::Error;
 fn survey_question_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -3952,9 +3952,9 @@ use std::error::Error;
 fn update_survey_question_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -4010,9 +4010,9 @@ use std::error::Error;
 fn delete_survey_question_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -4076,9 +4076,9 @@ use std::error::Error;
 fn survey_results_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -4170,9 +4170,9 @@ use std::error::Error;
 fn media_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -4255,9 +4255,9 @@ use std::fs::File;
 fn upload_media_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -4320,9 +4320,9 @@ use std::error::Error;
 fn upload_status_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -4376,9 +4376,9 @@ use std::error::Error;
 fn media_asset_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -4431,9 +4431,9 @@ use std::error::Error;
 fn delete_media_asset_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -4487,9 +4487,9 @@ use std::error::Error;
 fn slide_shows_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -4544,9 +4544,9 @@ use std::error::Error;
 fn slide_show_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -4605,9 +4605,9 @@ use std::error::Error;
 fn update_slide_show_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -4667,9 +4667,9 @@ use std::error::Error;
 fn delete_slide_show_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -4730,9 +4730,9 @@ use std::error::Error;
 fn terminal_branding_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -4847,9 +4847,9 @@ use std::error::Error;
 fn update_branding_asset_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -4913,9 +4913,9 @@ use std::error::Error;
 fn delete_branding_asset_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -5044,9 +5044,9 @@ use std::error::Error;
 fn merchant_profile_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -5104,9 +5104,9 @@ use std::error::Error;
 fn get_merchants_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -5221,9 +5221,9 @@ use std::error::Error;
 fn update_merchant_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -5285,9 +5285,9 @@ use std::error::Error;
 fn merchant_users_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -5346,9 +5346,9 @@ use std::error::Error;
 fn invite_merchant_user_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -5404,9 +5404,9 @@ use std::error::Error;
 fn add_gateway_merchant_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -5465,9 +5465,9 @@ use std::error::Error;
 fn add_test_merchant_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -5520,9 +5520,9 @@ use std::error::Error;
 fn delete_test_merchant_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -5610,9 +5610,9 @@ use std::error::Error;
 fn pricing_policy_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -5669,9 +5669,9 @@ use std::error::Error;
 fn partner_statements_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -5727,9 +5727,9 @@ use std::error::Error;
 fn partner_statement_detail_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -5786,9 +5786,9 @@ use std::error::Error;
 fn merchant_invoices_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -5846,9 +5846,9 @@ use std::error::Error;
 fn merchant_invoice_detail_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -5902,9 +5902,9 @@ use std::error::Error;
 fn partner_commission_breakdown_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -5964,9 +5964,9 @@ use std::error::Error;
 fn merchant_credential_generation_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -6031,9 +6031,9 @@ use std::error::Error;
 fn submit_application_example() -> Result<(), Box<dyn Error>> {
     // sample credentials
     let creds = blockchyp::APICredentials {
-        api_key: "ZDSMMZLGRPBPRTJUBTAFBYZ33Q".to_string(),
-        bearer_token: "ZLBW5NR4U5PKD5PNP3ZP3OZS5U".to_string(),
-        signing_key: "9c6a5e8e763df1c9256e3d72bd7f53dfbd07312938131c75b3bfd254da787947".to_string(),
+        api_key: "YOUR_API_KEY".to_string(),
+        bearer_token: "YOUR_BEARER_TOKEN".to_string(),
+        signing_key: "YOUR_SIGNING_KEY".to_string(),
     };
 
     // instantiate the client
@@ -6080,9 +6080,9 @@ shown in the example below.
 {
  "gatewayHost": "https://api.blockchyp.com",
  "testGatewayHost": "https://test.blockchyp.com",
- "apiKey": "PZZNEFK7HFULCB3HTLA7HRQDJU",
- "bearerToken": "QUJCHIKNXOMSPGQ4QLT2UJX5DI",
- "signingKey": "f88a72d8bc0965f193abc7006bbffa240663c10e4d1dc3ba2f81e0ca10d359f5"
+ "apiKey": "YOUR_API_KEY",
+ "bearerToken": "YOUR_BEARER_TOKEN",
+ "signingKey": "YOUR_SIGNING_KEY"
 }
 ```
 
