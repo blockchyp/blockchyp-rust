@@ -22,7 +22,7 @@ fn test_submit_application() {
         tax_id_number: "123456789".to_string(),
         entity_type: "CORPORATION".to_string(),
         state_of_incorporation: "UT".to_string(),
-        merchant_type: "RETAIL".to_string(),
+        merchant_type: "Retail".to_string(),
         business_description: "Payment processing solutions".to_string(),
         years_in_business: "5".to_string(),
         business_phone_number: "5555551234".to_string(),
@@ -60,7 +60,7 @@ fn test_submit_application() {
             country_code: "US".to_string(),
             ..Default::default()
         },
-        contact_role: "OWNER".to_string(),
+        contact_role: "partial-owner".to_string(),
         owners: Some(vec![
             blockchyp::Owner{
                 first_name: "John".to_string(),
@@ -98,10 +98,10 @@ fn test_submit_application() {
         high_transaction: "1000.00".to_string(),
         average_month: "10000.00".to_string(),
         high_month: "20000.00".to_string(),
-        refund_policy: "30_DAYS".to_string(),
+        refund_policy: "Refund".to_string(),
         refund_days: "30".to_string(),
         time_zone: "America/Denver".to_string(),
-        batch_close_time: "23:59".to_string(),
+        batch_close_time: "19:00".to_string(),
         multiple_locations: "false".to_string(),
         ebt_requested: "false".to_string(),
         ecommerce: "true".to_string(),

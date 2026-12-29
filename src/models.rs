@@ -4931,7 +4931,8 @@ pub struct Address {
     /// The postal code associated with the street address.
     #[serde(rename = "postalCode")]
     pub postal_code: String,
-    /// The ISO country code associated with the street address.
+    /// The country code associated with the street address. For merchant applications, use
+/// the two-letter code (ISO 3166-1 alpha-2), such as US.
     #[serde(rename = "countryCode")]
     pub country_code: String,
     /// The latitude component of the address's GPS coordinates.
@@ -8032,13 +8033,15 @@ pub struct MerchantApplication {
     /// The business tax identification number (EIN).
     #[serde(rename = "taxIdNumber")]
     pub tax_id_number: String,
-    /// The type of business entity.
+    /// The type of business entity. Accepted values: CORPORATION, LLC, PARTNERSHIP,
+/// SOLE_PROPRIETORSHIP, NON_PROFIT, GOVT.
     #[serde(rename = "entityType")]
     pub entity_type: String,
     /// The state where the business is incorporated.
     #[serde(rename = "stateOfIncorporation")]
     pub state_of_incorporation: String,
-    /// The primary type of business (e.g., Retail, Service, etc.).
+    /// The primary type of business. Accepted values: Retail, Service, Lodging,
+/// Restaurant, Professional, Non Profit, Government Agency, Other.
     #[serde(rename = "merchantType")]
     pub merchant_type: String,
     /// A short description of the products and services sold.
@@ -8089,7 +8092,8 @@ pub struct MerchantApplication {
     /// The home address of the primary contact.
     #[serde(rename = "contactHomeAddress")]
     pub contact_home_address: Address,
-    /// The role of the primary contact in the business.
+    /// The role of the primary contact in the business. Accepted values: full-owner,
+/// partial-owner, non-owner.
     #[serde(rename = "contactRole")]
     pub contact_role: String,
     /// List of individuals with 25% or more ownership in the company.
@@ -8110,19 +8114,21 @@ pub struct MerchantApplication {
     /// The highest expected monthly transaction volume.
     #[serde(rename = "highMonth")]
     pub high_month: String,
-    /// The refund policy of the business.
+    /// The refund policy of the business. Accepted values: Refund, Store Credit.
     #[serde(rename = "refundPolicy")]
     pub refund_policy: String,
     /// The number of days after purchase that refunds can be issued.
     #[serde(rename = "refundDays")]
     pub refund_days: String,
-    /// The time zone of the business.
+    /// The merchant's local time zone, as an IANA time zone name. Example: America/New_York.
     #[serde(rename = "timeZone")]
     pub time_zone: String,
-    /// The time when the daily batch should close.
+    /// The time when the daily batch should close, in the merchant's timeZone. Use 24 hour
+/// HH:MM format. For next day funding, batches must close before 9:30 PM Eastern.
+/// Example: 20:00 with America/Chicago is 9:00 PM Eastern.
     #[serde(rename = "batchCloseTime")]
     pub batch_close_time: String,
-    /// Indicates if the business has multiple locations.
+    /// Indicates if the business has multiple locations. Accepted values: true, false.
     #[serde(rename = "multipleLocations")]
     pub multiple_locations: String,
     /// The name of this specific business location.
@@ -8131,13 +8137,14 @@ pub struct MerchantApplication {
     /// The store number for this location.
     #[serde(rename = "storeNumber")]
     pub store_number: String,
-    /// Indicates if the business wants to accept EBT cards.
+    /// Indicates if the business wants to accept EBT cards. Accepted values: true, false.
     #[serde(rename = "ebtRequested")]
     pub ebt_requested: String,
     /// The FNS number issued by the USDA for EBT processing.
     #[serde(rename = "fnsNumber")]
     pub fns_number: String,
-    /// Indicates if the business plans to accept payments through a website.
+    /// Indicates if the business plans to accept payments through a website. Accepted
+/// values: true, false.
     #[serde(rename = "ecommerce")]
     pub ecommerce: String,
     /// Indicates if suppliers ship products directly to customers.
@@ -8155,10 +8162,12 @@ pub struct MerchantApplication {
     /// The number of days before shipment that customers are charged.
     #[serde(rename = "billBeforeShipmentDays")]
     pub bill_before_shipment_days: String,
-    /// Indicates if the business plans to process recurring payments.
+    /// Indicates if the business plans to process recurring payments. Accepted values:
+/// true, false.
     #[serde(rename = "subscriptionsSupported")]
     pub subscriptions_supported: String,
-    /// The frequency of recurring payments (if applicable).
+    /// The frequency of recurring payments (if applicable). Accepted values: Annual,
+/// Quarterly, Monthly, Daily.
     #[serde(rename = "subscriptionFrequency")]
     pub subscription_frequency: String,
     /// The full legal name of the person signing the application.
@@ -8191,13 +8200,15 @@ pub struct SubmitApplicationRequest {
     /// The business tax identification number (EIN).
     #[serde(rename = "taxIdNumber")]
     pub tax_id_number: String,
-    /// The type of business entity.
+    /// The type of business entity. Accepted values: CORPORATION, LLC, PARTNERSHIP,
+/// SOLE_PROPRIETORSHIP, NON_PROFIT, GOVT.
     #[serde(rename = "entityType")]
     pub entity_type: String,
     /// The state where the business is incorporated.
     #[serde(rename = "stateOfIncorporation")]
     pub state_of_incorporation: String,
-    /// The primary type of business (e.g., Retail, Service, etc.).
+    /// The primary type of business. Accepted values: Retail, Service, Lodging,
+/// Restaurant, Professional, Non Profit, Government Agency, Other.
     #[serde(rename = "merchantType")]
     pub merchant_type: String,
     /// A short description of the products and services sold.
@@ -8248,7 +8259,8 @@ pub struct SubmitApplicationRequest {
     /// The home address of the primary contact.
     #[serde(rename = "contactHomeAddress")]
     pub contact_home_address: Address,
-    /// The role of the primary contact in the business.
+    /// The role of the primary contact in the business. Accepted values: full-owner,
+/// partial-owner, non-owner.
     #[serde(rename = "contactRole")]
     pub contact_role: String,
     /// List of individuals with 25% or more ownership in the company.
@@ -8269,19 +8281,21 @@ pub struct SubmitApplicationRequest {
     /// The highest expected monthly transaction volume.
     #[serde(rename = "highMonth")]
     pub high_month: String,
-    /// The refund policy of the business.
+    /// The refund policy of the business. Accepted values: Refund, Store Credit.
     #[serde(rename = "refundPolicy")]
     pub refund_policy: String,
     /// The number of days after purchase that refunds can be issued.
     #[serde(rename = "refundDays")]
     pub refund_days: String,
-    /// The time zone of the business.
+    /// The merchant's local time zone, as an IANA time zone name. Example: America/New_York.
     #[serde(rename = "timeZone")]
     pub time_zone: String,
-    /// The time when the daily batch should close.
+    /// The time when the daily batch should close, in the merchant's timeZone. Use 24 hour
+/// HH:MM format. For next day funding, batches must close before 9:30 PM Eastern.
+/// Example: 20:00 with America/Chicago is 9:00 PM Eastern.
     #[serde(rename = "batchCloseTime")]
     pub batch_close_time: String,
-    /// Indicates if the business has multiple locations.
+    /// Indicates if the business has multiple locations. Accepted values: true, false.
     #[serde(rename = "multipleLocations")]
     pub multiple_locations: String,
     /// The name of this specific business location.
@@ -8290,13 +8304,14 @@ pub struct SubmitApplicationRequest {
     /// The store number for this location.
     #[serde(rename = "storeNumber")]
     pub store_number: String,
-    /// Indicates if the business wants to accept EBT cards.
+    /// Indicates if the business wants to accept EBT cards. Accepted values: true, false.
     #[serde(rename = "ebtRequested")]
     pub ebt_requested: String,
     /// The FNS number issued by the USDA for EBT processing.
     #[serde(rename = "fnsNumber")]
     pub fns_number: String,
-    /// Indicates if the business plans to accept payments through a website.
+    /// Indicates if the business plans to accept payments through a website. Accepted
+/// values: true, false.
     #[serde(rename = "ecommerce")]
     pub ecommerce: String,
     /// Indicates if suppliers ship products directly to customers.
@@ -8314,10 +8329,12 @@ pub struct SubmitApplicationRequest {
     /// The number of days before shipment that customers are charged.
     #[serde(rename = "billBeforeShipmentDays")]
     pub bill_before_shipment_days: String,
-    /// Indicates if the business plans to process recurring payments.
+    /// Indicates if the business plans to process recurring payments. Accepted values:
+/// true, false.
     #[serde(rename = "subscriptionsSupported")]
     pub subscriptions_supported: String,
-    /// The frequency of recurring payments (if applicable).
+    /// The frequency of recurring payments (if applicable). Accepted values: Annual,
+/// Quarterly, Monthly, Daily.
     #[serde(rename = "subscriptionFrequency")]
     pub subscription_frequency: String,
     /// The full legal name of the person signing the application.
